@@ -40,8 +40,11 @@ def test_mlp_gradients_match_torch():
     # Same network in torch, weights copied neuron by neuron.
     Ws, bs = [], []
     for layer in net.layers:
-        Ws.append(torch.tensor([[w.data for w in n.w] for n in layer], dtype=torch.float64,
-                               requires_grad=True))
+        Ws.append(
+            torch.tensor(
+                [[w.data for w in n.w] for n in layer], dtype=torch.float64, requires_grad=True
+            )
+        )
         bs.append(torch.tensor([n.b.data for n in layer], dtype=torch.float64, requires_grad=True))
     h = torch.tensor(xs, dtype=torch.float64)
     for i, (W, b) in enumerate(zip(Ws, bs, strict=True)):

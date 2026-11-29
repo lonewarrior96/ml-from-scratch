@@ -168,12 +168,16 @@ def write_svg(curve: list[tuple[int, float, float]], path: Path) -> None:
         pts = " ".join(xy(c[0], c[idx]) for c in curve)
         lines.append(f'<polyline points="{pts}" fill="none" stroke="{colour}" stroke-width="2"/>')
         ly = 20 + 16 * idx
-        lines.append(f'<line x1="{w - 150}" x2="{w - 130}" y1="{ly}" y2="{ly}" '
-                     f'stroke="{colour}" stroke-width="2"/>')
+        lines.append(
+            f'<line x1="{w - 150}" x2="{w - 130}" y1="{ly}" y2="{ly}" '
+            f'stroke="{colour}" stroke-width="2"/>'
+        )
         lines.append(f'<text x="{w - 124}" y="{ly + 4}">{name}</text>')
     lines.append(f'<text x="{w / 2}" y="{h - 6}" text-anchor="middle">step</text>')
-    lines.append(f'<text x="12" y="{h / 2}" transform="rotate(-90 12 {h / 2})" '
-                 'text-anchor="middle">cross-entropy (nats/char)</text>')
+    lines.append(
+        f'<text x="12" y="{h / 2}" transform="rotate(-90 12 {h / 2})" '
+        'text-anchor="middle">cross-entropy (nats/char)</text>'
+    )
     lines.append("</svg>")
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 

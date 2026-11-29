@@ -7,7 +7,12 @@ D, H = 32, 4
 
 def pair():
     ref = nn.TransformerEncoderLayer(
-        D, H, dim_feedforward=4 * D, dropout=0.0, activation="gelu", batch_first=True,
+        D,
+        H,
+        dim_feedforward=4 * D,
+        dropout=0.0,
+        activation="gelu",
+        batch_first=True,
         norm_first=True,
     ).double()
     ours = TransformerBlock(D, H).double()

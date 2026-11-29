@@ -23,8 +23,9 @@ def test_matches_sklearn():
         ours.explained_variance_ratio_, ref.explained_variance_ratio_, rtol=1e-10
     )
     np.testing.assert_allclose(ours.singular_values_, ref.singular_values_, rtol=1e-10)
-    np.testing.assert_allclose(align_signs(ours.components_, ref.components_), ref.components_,
-                               atol=1e-10)
+    np.testing.assert_allclose(
+        align_signs(ours.components_, ref.components_), ref.components_, atol=1e-10
+    )
     Z, Zr = ours.transform(X), ref.transform(X)
     np.testing.assert_allclose(np.abs(Z), np.abs(Zr), atol=1e-8)
 

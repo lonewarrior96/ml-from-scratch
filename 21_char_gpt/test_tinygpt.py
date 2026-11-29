@@ -5,8 +5,18 @@ from tinygpt import Config, TinyGPT, load_text, train
 
 
 def small_config(steps=60):
-    return Config(block=32, dim=32, heads=2, layers=1, batch=16, steps=steps, lr=3e-3,
-                  warmup=10, eval_every=30, seed=0)
+    return Config(
+        block=32,
+        dim=32,
+        heads=2,
+        layers=1,
+        batch=16,
+        steps=steps,
+        lr=3e-3,
+        warmup=10,
+        eval_every=30,
+        seed=0,
+    )
 
 
 def test_data_is_the_sonnets():

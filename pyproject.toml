@@ -39,3 +39,8 @@ extend-exclude = [".venv"]
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B", "UP", "NPY"]
+
+[tool.ruff.lint.per-file-ignores]
+# Tests use the legacy global NumPy RNG, seeded per test in conftest.py.
+"**/test_*.py" = ["NPY002"]
+"conftest.py" = ["NPY002"]

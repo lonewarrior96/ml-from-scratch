@@ -33,7 +33,9 @@ def test_forward_and_backward_match_torch(kw):
 def test_hand_worked_sum_kernel():
     x = np.arange(9.0).reshape(1, 1, 3, 3)
     y, _ = conv2d_forward(x, np.ones((1, 1, 2, 2)))
-    np.testing.assert_allclose(y[0, 0], [[0 + 1 + 3 + 4, 1 + 2 + 4 + 5], [3 + 4 + 6 + 7, 4 + 5 + 7 + 8]])
+    np.testing.assert_allclose(
+        y[0, 0], [[0 + 1 + 3 + 4, 1 + 2 + 4 + 5], [3 + 4 + 6 + 7, 4 + 5 + 7 + 8]]
+    )
 
 
 def test_col2im_is_adjoint_of_im2col():

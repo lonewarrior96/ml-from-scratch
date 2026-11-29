@@ -52,8 +52,11 @@ class Decoder:
         self.embed = rng.normal(0, 1, (vocab, dim))
         self.unembed = rng.normal(0, s, (dim, vocab))
         self.layers = [
-            LayerWeights(*(rng.normal(0, s, (dim, dim)) for _ in range(4)),
-                         rng.normal(0, s, (dim, 4 * dim)), rng.normal(0, s, (4 * dim, dim)))
+            LayerWeights(
+                *(rng.normal(0, s, (dim, dim)) for _ in range(4)),
+                rng.normal(0, s, (dim, 4 * dim)),
+                rng.normal(0, s, (4 * dim, dim)),
+            )
             for _ in range(layers)
         ]
 

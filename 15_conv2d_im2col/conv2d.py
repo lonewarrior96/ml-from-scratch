@@ -37,7 +37,12 @@ def im2col(x: Array, kh: int, kw: int, stride: int, padding: int, dilation: int)
 
 
 def col2im(
-    cols: Array, x_shape: tuple[int, ...], kh: int, kw: int, stride: int, padding: int,
+    cols: Array,
+    x_shape: tuple[int, ...],
+    kh: int,
+    kw: int,
+    stride: int,
+    padding: int,
     dilation: int,
 ) -> Array:
     """Adjoint of im2col: scatter-add each column back to the pixels it came from."""
@@ -54,7 +59,11 @@ def col2im(
 
 
 def conv2d_forward(
-    x: Array, w: Array, b: Array | None = None, stride: int = 1, padding: int = 0,
+    x: Array,
+    w: Array,
+    b: Array | None = None,
+    stride: int = 1,
+    padding: int = 0,
     dilation: int = 1,
 ) -> tuple[Array, ConvCache]:
     """Cross-correlation like ``torch.nn.functional.conv2d``.

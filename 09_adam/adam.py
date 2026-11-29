@@ -47,6 +47,7 @@ class Adam:
 
 
 class AdamW(Adam):
-    def __init__(self, params: list[Array], lr: float = 1e-3, weight_decay: float = 1e-2,
-                 **kw: float) -> None:
+    def __init__(
+        self, params: list[Array], lr: float = 1e-3, weight_decay: float = 1e-2, **kw: float
+    ) -> None:
         super().__init__(params, lr=lr, weight_decay=weight_decay, decoupled=True, **kw)

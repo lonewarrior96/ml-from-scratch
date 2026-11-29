@@ -52,7 +52,8 @@ class BatchNorm:
         if not self.training:  # statistics are constants in eval mode
             return g * scale, dgamma, dbeta
         dx = scale * (
-            g - g.mean(axis=axes, keepdims=True)
+            g
+            - g.mean(axis=axes, keepdims=True)
             - x_hat * (g * x_hat).mean(axis=axes, keepdims=True)
         )
         return dx, dgamma, dbeta
