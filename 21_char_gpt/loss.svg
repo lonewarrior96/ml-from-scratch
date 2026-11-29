@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" font-family="sans-serif" font-size="12">
+<rect width="560" height="300" fill="white"/>
+<line x1="44" x2="516" y1="256.0" y2="256.0" stroke="#ddd"/>
+<text x="36" y="256.0" text-anchor="end" dy="4">1</text>
+<line x1="44" x2="516" y1="203.0" y2="203.0" stroke="#ddd"/>
+<text x="36" y="203.0" text-anchor="end" dy="4">2</text>
+<line x1="44" x2="516" y1="150.0" y2="150.0" stroke="#ddd"/>
+<text x="36" y="150.0" text-anchor="end" dy="4">3</text>
+<line x1="44" x2="516" y1="97.0" y2="97.0" stroke="#ddd"/>
+<text x="36" y="97.0" text-anchor="end" dy="4">4</text>
+<line x1="44" x2="516" y1="44.0" y2="44.0" stroke="#ddd"/>
+<text x="36" y="44.0" text-anchor="end" dy="4">5</text>
+<text x="44.0" y="274" text-anchor="middle">0</text>
+<text x="138.4" y="274" text-anchor="middle">300</text>
+<text x="232.8" y="274" text-anchor="middle">600</text>
+<text x="327.2" y="274" text-anchor="middle">900</text>
+<text x="421.6" y="274" text-anchor="middle">1200</text>
+<text x="516.0" y="274" text-anchor="middle">1500</text>
+<polyline points="44.0,88.2 75.5,183.5 106.9,195.1 138.4,204.6 169.9,210.3 201.3,215.8 232.8,218.7 264.3,222.8 295.7,225.1 327.2,228.2 358.7,230.6 390.1,232.8 421.6,235.3 453.1,236.7 484.5,238.1 516.0,239.2" fill="none" stroke="#2563eb" stroke-width="2"/>
+<line x1="410" x2="430" y1="36" y2="36" stroke="#2563eb" stroke-width="2"/>
+<text x="436" y="40">train</text>
+<polyline points="44.0,87.8 75.5,181.4 106.9,191.1 138.4,200.1 169.9,203.5 201.3,208.1 232.8,209.2 264.3,212.2 295.7,213.7 327.2,214.8 358.7,216.0 390.1,216.5 421.6,216.4 453.1,216.3 484.5,216.4 516.0,216.0" fill="none" stroke="#dc2626" stroke-width="2"/>
+<line x1="410" x2="430" y1="52" y2="52" stroke="#dc2626" stroke-width="2"/>
+<text x="436" y="56">validation</text>
+<text x="280.0" y="294" text-anchor="middle">step</text>
+<text x="12" y="150.0" transform="rotate(-90 12 150.0)" text-anchor="middle">cross-entropy (nats/char)</text>
+</svg>
