@@ -1,0 +1,41 @@
+[project]
+name = "ml-from-scratch"
+version = "0.1.0"
+description = "Machine-learning and deep-learning building blocks implemented from scratch, each checked against a reference."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Vaibhav D A" }]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "torch>=2.4",
+    "scikit-learn>=1.4",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["."]
+python_files = ["test_*.py"]
+norecursedirs = [".venv", ".git", "data"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+extend-exclude = [".venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "NPY"]
