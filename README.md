@@ -3,6 +3,8 @@
 Machine-learning and deep-learning building blocks written from scratch in NumPy and PyTorch,
 each one tested against a trusted reference.
 
+![Demo: pytest runs the attention, multi-head attention and Adam tests; all 17 pass against PyTorch references](docs/demo.gif)
+
 [![CI](https://github.com/lonewarrior96/ml-from-scratch/actions/workflows/ci.yml/badge.svg)](https://github.com/lonewarrior96/ml-from-scratch/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776ab)
