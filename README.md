@@ -5,6 +5,18 @@ each one tested against a trusted reference.
 
 [![CI](https://github.com/lonewarrior96/ml-from-scratch/actions/workflows/ci.yml/badge.svg)](https://github.com/lonewarrior96/ml-from-scratch/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776ab)
+
+## Quick start
+
+```bash
+git clone https://github.com/lonewarrior96/ml-from-scratch.git
+cd ml-from-scratch
+uv sync                                    # NumPy, PyTorch (CPU), scikit-learn, pytest, ruff
+uv run pytest                              # 127 tests, a few seconds on a laptop CPU
+uv run pytest 04_attention                 # one topic
+uv run python scripts/mutation_check.py    # every topic's tests catch a planted bug
+```
 
 Every folder holds one idea: a short, typed implementation, a README with the maths, shapes
 and common pitfalls, and pytest tests. The tests compare against `torch.nn` /
@@ -43,7 +55,7 @@ Python 3.10 or newer (CI uses 3.12). With [uv](https://docs.astral.sh/uv/):
 
 ```bash
 uv sync            # installs NumPy, PyTorch (CPU wheels on Linux), scikit-learn, pytest, ruff
-uv run pytest      # about 130 tests, a few seconds on a laptop CPU
+uv run pytest      # 127 tests, a few seconds on a laptop CPU
 uv run ruff check .
 ```
 
@@ -69,6 +81,10 @@ folder's tests then fail. Run it with `uv run python scripts/mutation_check.py`.
 - Deterministic: tests seed `random`, NumPy and PyTorch; comparisons run in float64.
 - CPU only, no downloads at test time; the one dataset (Shakespeare's sonnets, public domain)
   is checked in at 100 kB.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Licence
 
